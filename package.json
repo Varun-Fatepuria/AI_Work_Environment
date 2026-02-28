@@ -2,13 +2,12 @@
   "name": "resume_project",
   "private": true,
   "version": "0.0.0",
-  "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "start": "nodemon server_index.js"
+    "start": "npx nodemon server_index.js"
   },
   "dependencies": {
     "@react-oauth/google": "^0.13.4",

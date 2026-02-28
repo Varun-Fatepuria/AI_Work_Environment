@@ -14,6 +14,7 @@ function App() {
         <Route path='/' element={<Login/>}/>
         <Route path='/Dashboard' element={<Dashboard/>}/>
         <Route path='/Meeting' element={<Meeting/>}/>
+        <Route path='/Room/:roomId' element={<Room/>}/>
     </Routes>
     </SocketProvider>
   </Router>
